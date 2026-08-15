@@ -1,0 +1,78 @@
+{
+  "language": "中文",
+  "dir": "ltr",
+  "ui": {
+    "language": "Language",
+    "kicker": "一次简短的项目探索之旅",
+    "title": "进入项目<br><em>有很多方式。</em>",
+    "lead": "跟随你的好奇心。通过几个选择，我们会找到最可能让你理解并关心这个项目的视角。",
+    "begin": "开始旅程",
+    "path": "你的路径",
+    "result": "我们找到了你的入口",
+    "close": "另外两个方向也很接近。",
+    "restart": "重新开始",
+    "enter": "进入这个方向"
+  },
+  "audiences": {
+    "public_media": [
+      "解读者",
+      "公众、媒体与教育工作者",
+      "General Public, Media & Educators",
+      "Explore the project from the perspective of 公众、媒体与教育工作者."
+    ],
+    "scientific": [
+      "研究者",
+      "科学与学术界",
+      "Scientific & Academic Community",
+      "Explore the project from the perspective of 科学与学术界."
+    ],
+    "government": [
+      "守护者",
+      "政府、地方当局与国际组织",
+      "Government, Territorial Authorities & International Organizations",
+      "Explore the project from the perspective of 政府、地方当局与国际组织."
+    ],
+    "environmental": [
+      "生态守护者",
+      "环境组织与保护界",
+      "Environmental Organizations & Conservation Community",
+      "Explore the project from the perspective of 环境组织与保护界."
+    ],
+    "engineering": [
+      "建设者",
+      "工程、技术与开源社区",
+      "Engineering, Technology & Open-Source Community",
+      "Explore the project from the perspective of 工程、技术与开源社区."
+    ],
+    "investment": [
+      "催化者",
+      "投资者、基金会、慈善家与赞助者",
+      "Investors, Foundations, Philanthropists & Sponsors",
+      "Explore the project from the perspective of 投资者、基金会、慈善家与赞助者."
+    ],
+    "participation": [
+      "探索者",
+      "志愿者、研究者与未来居民",
+      "Volunteers, Researchers & Prospective Inhabitants",
+      "Explore the project from the perspective of 志愿者、研究者与未来居民."
+    ],
+    "local_civil": [
+      "邻里",
+      "当地居民、文化机构与公民社会",
+      "Local Populations, Cultural Institutions & Civil Society",
+      "Explore the project from the perspective of 当地居民、文化机构与公民社会."
+    ],
+    "architecture": [
+      "创作者",
+      "建筑、城市与设计界",
+      "Architectural, Urban & Design Community",
+      "Explore the project from the perspective of 建筑、城市与设计界."
+    ],
+    "strategy": [
+      "远见者",
+      "战略与长期发展领域",
+      "Strategic / Long-Horizon Audience",
+      "Explore the project from the perspective of 战略与长期发展领域."
+    ]
+  }
+}

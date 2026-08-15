@@ -1,0 +1,78 @@
+{
+  "language": "Português",
+  "dir": "ltr",
+  "ui": {
+    "language": "Language",
+    "kicker": "UMA BREVE JORNADA PELO PROJETO",
+    "title": "Há muitos caminhos<br><em>para entrar.</em>",
+    "lead": "Siga a sua curiosidade. Algumas escolhas revelarão a perspetiva que provavelmente tornará este projeto mais significativo para si.",
+    "begin": "Começar a jornada",
+    "path": "O SEU CAMINHO",
+    "result": "ENCONTRÁMOS A SUA ENTRADA",
+    "close": "Há outros dois caminhos muito próximos.",
+    "restart": "Começar de novo",
+    "enter": "Entrar neste caminho"
+  },
+  "audiences": {
+    "public_media": [
+      "O Intérprete",
+      "Público geral, media e educadores",
+      "General Public, Media & Educators",
+      "Explore the project from the perspective of público geral, media e educadores."
+    ],
+    "scientific": [
+      "O Investigador",
+      "Comunidade científica e académica",
+      "Scientific & Academic Community",
+      "Explore the project from the perspective of comunidade científica e académica."
+    ],
+    "government": [
+      "O Guardião",
+      "Governos, autoridades territoriais e organizações internacionais",
+      "Government, Territorial Authorities & International Organizations",
+      "Explore the project from the perspective of governos, autoridades territoriais e organizações internacionais."
+    ],
+    "environmental": [
+      "O Protetor",
+      "Organizações ambientais e conservação",
+      "Environmental Organizations & Conservation Community",
+      "Explore the project from the perspective of organizações ambientais e conservação."
+    ],
+    "engineering": [
+      "O Construtor",
+      "Engenharia, tecnologia e código aberto",
+      "Engineering, Technology & Open-Source Community",
+      "Explore the project from the perspective of engenharia, tecnologia e código aberto."
+    ],
+    "investment": [
+      "O Catalisador",
+      "Investidores, fundações, filantropos e patrocinadores",
+      "Investors, Foundations, Philanthropists & Sponsors",
+      "Explore the project from the perspective of investidores, fundações, filantropos e patrocinadores."
+    ],
+    "participation": [
+      "O Explorador",
+      "Voluntários, investigadores e futuros habitantes",
+      "Volunteers, Researchers & Prospective Inhabitants",
+      "Explore the project from the perspective of voluntários, investigadores e futuros habitantes."
+    ],
+    "local_civil": [
+      "O Vizinho",
+      "Populações locais, instituições culturais e sociedade civil",
+      "Local Populations, Cultural Institutions & Civil Society",
+      "Explore the project from the perspective of populações locais, instituições culturais e sociedade civil."
+    ],
+    "architecture": [
+      "O Criador",
+      "Arquitetura, urbanismo e design",
+      "Architectural, Urban & Design Community",
+      "Explore the project from the perspective of arquitetura, urbanismo e design."
+    ],
+    "strategy": [
+      "O Visionário",
+      "Estratégia e longo prazo",
+      "Strategic / Long-Horizon Audience",
+      "Explore the project from the perspective of estratégia e longo prazo."
+    ]
+  }
+}

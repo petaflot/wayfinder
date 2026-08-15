@@ -1,0 +1,78 @@
+{
+  "language": "Deutsch",
+  "dir": "ltr",
+  "ui": {
+    "language": "Language",
+    "kicker": "EINE KURZE REISE DURCH DAS PROJEKT",
+    "title": "Es gibt viele Wege<br><em>hinein.</em>",
+    "lead": "Folgen Sie Ihrer Neugier. Einige Entscheidungen zeigen Ihnen die Perspektive, die dieses Projekt besonders relevant macht.",
+    "begin": "Reise beginnen",
+    "path": "IHR WEG",
+    "result": "WIR HABEN IHREN ZUGANG GEFUNDEN",
+    "close": "Zwei weitere Wege liegen knapp dahinter.",
+    "restart": "Neu beginnen",
+    "enter": "Diesen Weg öffnen"
+  },
+  "audiences": {
+    "public_media": [
+      "Der Vermittler",
+      "Allgemeine Öffentlichkeit, Medien & Bildung",
+      "General Public, Media & Educators",
+      "Explore the project from the perspective of allgemeine öffentlichkeit, medien & bildung."
+    ],
+    "scientific": [
+      "Der Forscher",
+      "Wissenschaft & akademische Gemeinschaft",
+      "Scientific & Academic Community",
+      "Explore the project from the perspective of wissenschaft & akademische gemeinschaft."
+    ],
+    "government": [
+      "Der Verwalter",
+      "Regierungen, Gebietskörperschaften & internationale Organisationen",
+      "Government, Territorial Authorities & International Organizations",
+      "Explore the project from the perspective of regierungen, gebietskörperschaften & internationale organisationen."
+    ],
+    "environmental": [
+      "Der Hüter",
+      "Umweltorganisationen & Naturschutz",
+      "Environmental Organizations & Conservation Community",
+      "Explore the project from the perspective of umweltorganisationen & naturschutz."
+    ],
+    "engineering": [
+      "Der Erbauer",
+      "Ingenieurwesen, Technologie & Open Source",
+      "Engineering, Technology & Open-Source Community",
+      "Explore the project from the perspective of ingenieurwesen, technologie & open source."
+    ],
+    "investment": [
+      "Der Katalysator",
+      "Investoren, Stiftungen, Philanthropen & Sponsoren",
+      "Investors, Foundations, Philanthropists & Sponsors",
+      "Explore the project from the perspective of investoren, stiftungen, philanthropen & sponsoren."
+    ],
+    "participation": [
+      "Der Entdecker",
+      "Freiwillige, Forschende & künftige Bewohner",
+      "Volunteers, Researchers & Prospective Inhabitants",
+      "Explore the project from the perspective of freiwillige, forschende & künftige bewohner."
+    ],
+    "local_civil": [
+      "Der Nachbar",
+      "Lokale Bevölkerung, Kulturinstitutionen & Zivilgesellschaft",
+      "Local Populations, Cultural Institutions & Civil Society",
+      "Explore the project from the perspective of lokale bevölkerung, kulturinstitutionen & zivilgesellschaft."
+    ],
+    "architecture": [
+      "Der Gestalter",
+      "Architektur, Städtebau & Design",
+      "Architectural, Urban & Design Community",
+      "Explore the project from the perspective of architektur, städtebau & design."
+    ],
+    "strategy": [
+      "Der Visionär",
+      "Strategie & langfristige Perspektive",
+      "Strategic / Long-Horizon Audience",
+      "Explore the project from the perspective of strategie & langfristige perspektive."
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "language": "Español",
+  "dir": "ltr",
+  "ui": {
+    "language": "Language",
+    "kicker": "UN BREVE VIAJE POR EL PROYECTO",
+    "title": "Hay muchas formas<br><em>de entrar.</em>",
+    "lead": "Sigue tu curiosidad. Unas pocas decisiones revelarán la perspectiva que probablemente hará que este proyecto tenga más sentido para ti.",
+    "begin": "Comenzar el viaje",
+    "path": "TU CAMINO",
+    "result": "HEMOS ENCONTRADO TU ENTRADA",
+    "close": "Hay otros dos caminos muy cerca.",
+    "restart": "Empezar de nuevo",
+    "enter": "Entrar en este camino"
+  },
+  "audiences": {
+    "public_media": [
+      "El Intérprete",
+      "Público general, medios y educadores",
+      "General Public, Media & Educators",
+      "Explore the project from the perspective of público general, medios y educadores."
+    ],
+    "scientific": [
+      "El Investigador",
+      "Comunidad científica y académica",
+      "Scientific & Academic Community",
+      "Explore the project from the perspective of comunidad científica y académica."
+    ],
+    "government": [
+      "El Custodio",
+      "Gobiernos, autoridades territoriales y organizaciones internacionales",
+      "Government, Territorial Authorities & International Organizations",
+      "Explore the project from the perspective of gobiernos, autoridades territoriales y organizaciones internacionales."
+    ],
+    "environmental": [
+      "El Guardián",
+      "Organizaciones ambientales y conservación",
+      "Environmental Organizations & Conservation Community",
+      "Explore the project from the perspective of organizaciones ambientales y conservación."
+    ],
+    "engineering": [
+      "El Constructor",
+      "Ingeniería, tecnología y código abierto",
+      "Engineering, Technology & Open-Source Community",
+      "Explore the project from the perspective of ingeniería, tecnología y código abierto."
+    ],
+    "investment": [
+      "El Catalizador",
+      "Inversores, fundaciones, filántropos y patrocinadores",
+      "Investors, Foundations, Philanthropists & Sponsors",
+      "Explore the project from the perspective of inversores, fundaciones, filántropos y patrocinadores."
+    ],
+    "participation": [
+      "El Explorador",
+      "Voluntarios, investigadores y futuros habitantes",
+      "Volunteers, Researchers & Prospective Inhabitants",
+      "Explore the project from the perspective of voluntarios, investigadores y futuros habitantes."
+    ],
+    "local_civil": [
+      "El Vecino",
+      "Poblaciones locales, instituciones culturales y sociedad civil",
+      "Local Populations, Cultural Institutions & Civil Society",
+      "Explore the project from the perspective of poblaciones locales, instituciones culturales y sociedad civil."
+    ],
+    "architecture": [
+      "El Creador",
+      "Arquitectura, urbanismo y diseño",
+      "Architectural, Urban & Design Community",
+      "Explore the project from the perspective of arquitectura, urbanismo y diseño."
+    ],
+    "strategy": [
+      "El Visionario",
+      "Estrategia y largo plazo",
+      "Strategic / Long-Horizon Audience",
+      "Explore the project from the perspective of estrategia y largo plazo."
+    ]
+  }
+}

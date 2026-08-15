@@ -1,0 +1,78 @@
+{
+  "language": "हिन्दी",
+  "dir": "ltr",
+  "ui": {
+    "language": "Language",
+    "kicker": "परियोजना के भीतर एक छोटी यात्रा",
+    "title": "अंदर आने के<br><em>कई रास्ते हैं।</em>",
+    "lead": "अपनी जिज्ञासा का अनुसरण करें। कुछ चुनाव हमें उस दृष्टिकोण तक ले जाएंगे जो इस परियोजना को आपके लिए सबसे अधिक अर्थपूर्ण बनाएगा।",
+    "begin": "यात्रा शुरू करें",
+    "path": "आपका मार्ग",
+    "result": "हमें आपका प्रवेश-बिंदु मिल गया",
+    "close": "दो अन्य रास्ते भी बहुत करीब हैं।",
+    "restart": "फिर से शुरू करें",
+    "enter": "इस मार्ग में प्रवेश करें"
+  },
+  "audiences": {
+    "public_media": [
+      "व्याख्याकार",
+      "आम जनता, मीडिया और शिक्षक",
+      "General Public, Media & Educators",
+      "Explore the project from the perspective of आम जनता, मीडिया और शिक्षक."
+    ],
+    "scientific": [
+      "अन्वेषक",
+      "वैज्ञानिक और अकादमिक समुदाय",
+      "Scientific & Academic Community",
+      "Explore the project from the perspective of वैज्ञानिक और अकादमिक समुदाय."
+    ],
+    "government": [
+      "संरक्षक",
+      "सरकार, क्षेत्रीय प्राधिकरण और अंतरराष्ट्रीय संगठन",
+      "Government, Territorial Authorities & International Organizations",
+      "Explore the project from the perspective of सरकार, क्षेत्रीय प्राधिकरण और अंतरराष्ट्रीय संगठन."
+    ],
+    "environmental": [
+      "रक्षक",
+      "पर्यावरण संगठन और संरक्षण समुदाय",
+      "Environmental Organizations & Conservation Community",
+      "Explore the project from the perspective of पर्यावरण संगठन और संरक्षण समुदाय."
+    ],
+    "engineering": [
+      "निर्माता",
+      "इंजीनियरिंग, तकनीक और ओपन-सोर्स समुदाय",
+      "Engineering, Technology & Open-Source Community",
+      "Explore the project from the perspective of इंजीनियरिंग, तकनीक और ओपन-सोर्स समुदाय."
+    ],
+    "investment": [
+      "उत्प्रेरक",
+      "निवेशक, फाउंडेशन, परोपकारी और प्रायोजक",
+      "Investors, Foundations, Philanthropists & Sponsors",
+      "Explore the project from the perspective of निवेशक, फाउंडेशन, परोपकारी और प्रायोजक."
+    ],
+    "participation": [
+      "अन्वेषी",
+      "स्वयंसेवक, शोधकर्ता और संभावित निवासी",
+      "Volunteers, Researchers & Prospective Inhabitants",
+      "Explore the project from the perspective of स्वयंसेवक, शोधकर्ता और संभावित निवासी."
+    ],
+    "local_civil": [
+      "पड़ोसी",
+      "स्थानीय आबादी, सांस्कृतिक संस्थान और नागरिक समाज",
+      "Local Populations, Cultural Institutions & Civil Society",
+      "Explore the project from the perspective of स्थानीय आबादी, सांस्कृतिक संस्थान और नागरिक समाज."
+    ],
+    "architecture": [
+      "रचनाकार",
+      "वास्तुकला, शहरी और डिजाइन समुदाय",
+      "Architectural, Urban & Design Community",
+      "Explore the project from the perspective of वास्तुकला, शहरी और डिजाइन समुदाय."
+    ],
+    "strategy": [
+      "दूरदर्शी",
+      "रणनीति और दीर्घकालिक दृष्टि",
+      "Strategic / Long-Horizon Audience",
+      "Explore the project from the perspective of रणनीति और दीर्घकालिक दृष्टि."
+    ]
+  }
+}

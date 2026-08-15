@@ -1,0 +1,78 @@
+{
+  "language": "English",
+  "dir": "ltr",
+  "ui": {
+    "language": "Language",
+    "kicker": "A SHORT JOURNEY THROUGH THE PROJECT",
+    "title": "There are many ways<br><em>in.</em>",
+    "lead": "Follow your curiosity. A few choices will reveal the perspective most likely to make this project meaningful to you.",
+    "begin": "Begin the journey",
+    "path": "YOUR PATH",
+    "result": "WE FOUND YOUR WAY IN",
+    "close": "Two other paths are close behind.",
+    "restart": "Begin again",
+    "enter": "Enter this path"
+  },
+  "audiences": {
+    "public_media": [
+      "The Interpreter",
+      "General Public, Media & Educators",
+      "General Public, Media & Educators",
+      "Explore the project from the perspective of general public, media & educators."
+    ],
+    "scientific": [
+      "The Investigator",
+      "Scientific & Academic Community",
+      "Scientific & Academic Community",
+      "Explore the project from the perspective of scientific & academic community."
+    ],
+    "government": [
+      "The Steward",
+      "Government, Territorial Authorities & International Organizations",
+      "Government, Territorial Authorities & International Organizations",
+      "Explore the project from the perspective of government, territorial authorities & international organizations."
+    ],
+    "environmental": [
+      "The Guardian",
+      "Environmental Organizations & Conservation Community",
+      "Environmental Organizations & Conservation Community",
+      "Explore the project from the perspective of environmental organizations & conservation community."
+    ],
+    "engineering": [
+      "The Builder",
+      "Engineering, Technology & Open-Source Community",
+      "Engineering, Technology & Open-Source Community",
+      "Explore the project from the perspective of engineering, technology & open-source community."
+    ],
+    "investment": [
+      "The Catalyst",
+      "Investors, Foundations, Philanthropists & Sponsors",
+      "Investors, Foundations, Philanthropists & Sponsors",
+      "Explore the project from the perspective of investors, foundations, philanthropists & sponsors."
+    ],
+    "participation": [
+      "The Explorer",
+      "Volunteers, Researchers & Prospective Inhabitants",
+      "Volunteers, Researchers & Prospective Inhabitants",
+      "Explore the project from the perspective of volunteers, researchers & prospective inhabitants."
+    ],
+    "local_civil": [
+      "The Neighbor",
+      "Local Populations, Cultural Institutions & Civil Society",
+      "Local Populations, Cultural Institutions & Civil Society",
+      "Explore the project from the perspective of local populations, cultural institutions & civil society."
+    ],
+    "architecture": [
+      "The Maker",
+      "Architectural, Urban & Design Community",
+      "Architectural, Urban & Design Community",
+      "Explore the project from the perspective of architectural, urban & design community."
+    ],
+    "strategy": [
+      "The Visionary",
+      "Strategic / Long-Horizon Audience",
+      "Strategic / Long-Horizon Audience",
+      "Explore the project from the perspective of strategic / long-horizon audience."
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "language": "Français",
+  "dir": "ltr",
+  "ui": {
+    "language": "Language",
+    "kicker": "UNE COURTE AVENTURE À TRAVERS LE PROJET",
+    "title": "Il y a mille façons<br><em>d'entrer.</em>",
+    "lead": "Suivez votre curiosité. Quelques choix vont révéler la perspective qui donnera le plus de sens à ce projet pour vous.",
+    "begin": "Commencer l'aventure",
+    "path": "VOTRE PARCOURS",
+    "result": "NOUS AVONS TROUVÉ VOTRE POINT D'ENTRÉE",
+    "close": "Deux autres pistes sont tout près.",
+    "restart": "Recommencer",
+    "enter": "Entrer dans cette voie"
+  },
+  "audiences": {
+    "public_media": [
+      "L'Interprète",
+      "Grand public, médias & enseignants",
+      "General Public, Media & Educators",
+      "Explore the project from the perspective of grand public, médias & enseignants."
+    ],
+    "scientific": [
+      "L'Investigateur",
+      "Communauté scientifique & académique",
+      "Scientific & Academic Community",
+      "Explore the project from the perspective of communauté scientifique & académique."
+    ],
+    "government": [
+      "Le Gardien",
+      "Gouvernements, autorités territoriales & organisations internationales",
+      "Government, Territorial Authorities & International Organizations",
+      "Explore the project from the perspective of gouvernements, autorités territoriales & organisations internationales."
+    ],
+    "environmental": [
+      "Le Protecteur",
+      "Organisations environnementales & conservation",
+      "Environmental Organizations & Conservation Community",
+      "Explore the project from the perspective of organisations environnementales & conservation."
+    ],
+    "engineering": [
+      "Le Constructeur",
+      "Ingénierie, technologie & open source",
+      "Engineering, Technology & Open-Source Community",
+      "Explore the project from the perspective of ingénierie, technologie & open source."
+    ],
+    "investment": [
+      "Le Catalyseur",
+      "Investisseurs, fondations, philanthropes & sponsors",
+      "Investors, Foundations, Philanthropists & Sponsors",
+      "Explore the project from the perspective of investisseurs, fondations, philanthropes & sponsors."
+    ],
+    "participation": [
+      "L'Explorateur",
+      "Volontaires, chercheurs & futurs habitants",
+      "Volunteers, Researchers & Prospective Inhabitants",
+      "Explore the project from the perspective of volontaires, chercheurs & futurs habitants."
+    ],
+    "local_civil": [
+      "Le Voisin",
+      "Populations locales, institutions culturelles & société civile",
+      "Local Populations, Cultural Institutions & Civil Society",
+      "Explore the project from the perspective of populations locales, institutions culturelles & société civile."
+    ],
+    "architecture": [
+      "Le Concepteur",
+      "Architecture, urbanisme & design",
+      "Architectural, Urban & Design Community",
+      "Explore the project from the perspective of architecture, urbanisme & design."
+    ],
+    "strategy": [
+      "Le Visionnaire",
+      "Stratégie & long terme",
+      "Strategic / Long-Horizon Audience",
+      "Explore the project from the perspective of stratégie & long terme."
+    ]
+  }
+}
